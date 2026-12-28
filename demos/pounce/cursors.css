@@ -1,0 +1,8 @@
+@media(any-pointer:fine){
+ :is(.site,.pg)[data-pointer=dot],:is(.site,.pg)[data-pointer=dot] :is(button,a,.big){cursor:url("./media/dot-1.png") 16 16,auto}
+ .site[data-pointer=yarn],.site[data-pointer=yarn] :is(button,a,.big){cursor:url("./media/yarn-1.png") 16 16,auto}
+ @supports (cursor:image-set(url("./media/dot-1.png") 1x),auto){
+  :is(.site,.pg)[data-pointer=dot],:is(.site,.pg)[data-pointer=dot] :is(button,a,.big){cursor:image-set(url("./media/dot-1.png") 1x,url("./media/dot-2.png") 2x) 16 16,auto}
+  .site[data-pointer=yarn],.site[data-pointer=yarn] :is(button,a,.big){cursor:image-set(url("./media/yarn-1.png") 1x,url("./media/yarn-2.png") 2x) 16 16,auto}
+ }
+}
