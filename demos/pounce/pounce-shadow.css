@@ -1,0 +1,18 @@
+
+  :host{display:inline-block;position:relative;width:260px;height:230px;vertical-align:middle;isolation:isolate;user-select:none;-webkit-user-select:none}
+  :host([interactive]){touch-action:pan-y;cursor:pointer}
+  :host([mode="cursor"]){position:fixed;inset:0;width:100%;height:100%;z-index:9999;pointer-events:none;overflow:hidden}
+  :host([hidden]){display:none}
+  *{box-sizing:border-box;pointer-events:none}
+  .floor,.sprite,.fallback,canvas,.still-shadow{position:absolute;display:block;left:50%;top:50%;transform:translate(-50%,-50%)}
+  .sprite{width:0;height:0}
+  .floor{display:none;border-radius:50%;background:var(--pounce-mat,#e9b53a);top:71.9%}
+  :host([mat]) .floor{display:block}
+  :host([mode="cursor"]) .floor,:host([mode="cursor"]) .fallback,:host([mode="cursor"]) .still-shadow{display:none}
+  :host([skin="xiaohei"]) .fallback,:host([skin="xiaohei"]) .still-shadow{display:none!important}
+  .fallback{max-width:none;height:auto}
+  .still-shadow{background:radial-gradient(ellipse at center,rgba(63,39,21,.24),transparent 70%)}
+  canvas{opacity:0}
+  .live canvas{opacity:1}
+  :host(.pg-still) .fallback,:host(.pg-still) .still-shadow,.live .fallback,.live .still-shadow,:host([no-shadow]) .still-shadow{display:none}
+  :host([mode="cursor"]) .sprite{top:0;left:0;will-change:transform}

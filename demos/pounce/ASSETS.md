@@ -22,3 +22,9 @@
 ## English summary
 
 The project's own software and associated technical documentation are licensed under MIT + No Claude 1.0 (LicenseRef-MITNC-1.0) starting with v0.5.1. Earlier versions retain their original MIT terms. Rights in the Pounce branding, logo and specific character artwork are reserved. The code license does not grant rights to reuse the brand or character art in other products, websites or promotional materials. Use your own artwork or obtain permission. Third-party components retain their respective licenses.
+
+## 非官方非商业二创 / Unofficial fan work
+
+网页中的小黑及嘿咻源自木头创作的《罗小黑战记》。角色与原作权利归原权利人，Pounce 的代码许可不授予这些角色的美术使用权。本项目与原作方无官方合作关系。互动灵感来自 Bitan Paul 的 Cat Cursor（https://www.catcursor.space/）。
+
+Xiaohei and Heyxi are an unofficial, noncommercial fan interpretation of characters from The Legend of Hei by MTJJ. Rights to the original characters remain with their respective owners and are excluded from the software license. Interaction inspired by Bitan Paul’s Cat Cursor.
